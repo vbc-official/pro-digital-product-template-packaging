@@ -1,0 +1,17 @@
+{
+  "name": "pro-digital-product-template-packaging",
+  "displayName": "Packaging Templates, Notion Systems, and Digital Downloads for Sale (Đóng gói Template, hệ thống Notion và sản phẩm số để thương mại hóa)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-digital-product-template-packaging",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Packaging Templates, Notion Systems, and Digital Downloads for Sale | Đóng gói Template, hệ thống Notion và sản phẩm số để thương mại hóa - Biến quy trình cá nhân, mẫu Notion",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-digital-product-template-packaging (Đóng gói Template, hệ thống Notion và sản phẩm số để thương mại hóa) to my current task",
+    "Validate inputs and checklist for pro-digital-product-template-packaging"
+  ]
+}
